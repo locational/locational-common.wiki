@@ -8,11 +8,11 @@
 
 
 ## Libraries
-* [ ]  `universe` (and its link to dc.js)
-* [ ]  one of the transducer libraries (`transducers.js`/`transducer-js`/`transduce`/`transducist`)
-* [ ]  reductio for more advanced aggregations on `crossfilter`
+* [ ]  `universe` (and its link to dc.js) - https://crossfilter.github.io/universe/
+* [ ]  `reductio` for more advanced aggregations on `crossfilter` - https://github.com/crossfilter/reductio
+* [ ]  one or more of the _transducer_ libraries (on `npm`: `transducers.js`/`transducer-js`/`transduce`/`transducist`)
 
 ## Now for something completely different
-* [ ]  `frappe` (backend not charts)
+* [ ]  `frappe` (backend not charts) - https://frappe.io/docs/
 
 
