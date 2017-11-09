@@ -8,11 +8,12 @@ In the following list, `data` refers to larger, homogenous collections of simila
 2. Process data outside the view
 
 
+
 ## Transducing data for display
 
 Expect to receive a request for data, and be able to return a 
 
-1. Cache requests if you can
+1. Requests for updated data are throttled/cached/combined or otherwise reduce number of recalculations
 2. Lazy evaluate if you can
 
 
@@ -20,7 +21,7 @@ Expect to receive a request for data, and be able to return a
 
 > "Everything is a chart - except anything that cannot be."
 
-1. Except charts to have a unified interface for every chart type (incl. maps?)
+1. Expect charts to have a unified interface for every chart type (incl. maps?)
 2. Charts can take `addEventListeners` for clicks
 3. Charts will be updated only when specifically called - e.g. in response to a change in an observed `filter` re-calling a `calculateChartData` function
 
