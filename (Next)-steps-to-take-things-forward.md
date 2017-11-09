@@ -2,7 +2,7 @@
 
 Could be in a new repo, could be on Runkit. Spend as close to zero time on UI as possible. (Note: `ava` doesn't run on Runkit, but we can just use a simple assertion library (e.g. `chai`) rather than a full test-runner)
 
-* [ ]  create some simple sample data - few tens of rows max
+* [ ]  create some simple sample data - few tens of rows max (ideally in a shared location like a `gist`)
 * [ ]  write text description of a few specific aggregations we've already done (e.g. 1 simple, 1 with denominator, 1 with a dependency)
 * [ ]  write *tests* for each - not tied to any specific implementation
 * [ ]  try a general codification of the description of each
