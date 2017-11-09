@@ -3,7 +3,7 @@ In the following list, `data` refers to larger, homogenous collections of simila
 
 ## Components, state and data
 
-1. Do not observe `data` and no `data` in `state`
+1. Do not observe `data` (and no `data` in `state`)
 3. Views must observe at least 1 filter or control for the data
 2. Process data outside the view
 
